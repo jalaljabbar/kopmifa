@@ -1,0 +1,2 @@
+# kopmifa
+Aplikasi POS Sederhana
